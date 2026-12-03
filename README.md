@@ -169,3 +169,8 @@ Runs each demo's `--help` through the import form, then concatenates `facet.crus
 `facet_test.crush` for the self test (it needs the internals; needs `crush-run` on PATH). Design notes:
 [`docs/plans/2026-10-31-facet-design.md`](docs/plans/2026-10-31-facet-design.md).
 Requires crush-ast ≥ 0.9.0.
+
+## License
+
+Licensed under either of [MIT](LICENSE-MIT) or [Apache License 2.0](LICENSE-APACHE) at
+your option.
