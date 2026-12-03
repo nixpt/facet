@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-12-03
+
+### Added
+- `LICENSE-MIT` and `LICENSE-APACHE`; the package is `MIT OR Apache-2.0`. No code changes.
+
 ## 0.3.0 — 2026-11-14
 
 ### Added
