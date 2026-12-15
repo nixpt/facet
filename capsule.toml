@@ -1,6 +1,6 @@
 [capsule]
 name = "facet"
-version = "0.3.1"
+version = "0.3.2"
 description = "CLI argument parser and help renderer for Crush programs, written in Crush"
 entry = "facet.crush"
 language = "crush"
@@ -9,3 +9,4 @@ platforms = ["linux", "macos", "windows"]
 
 [capabilities]
 required = ["io.print", "sys.args", "sys.exit"]
+optional = ["env.get"]
