@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.2 — 2026-12-15
+
+### Fixed
+- `capsule.toml` now declares `env.get` as an `optional` capability. `facet_env.crush`
+  (the opt-in `env:` fallback companion) calls `env.get`, which the manifest omitted.
+  `facet.crush` alone is unchanged (io.print, sys.args, sys.exit). No code change.
+
 ## 0.3.1 — 2026-12-03
 
 ### Added
